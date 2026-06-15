@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "maps": [
+    "djay-pro/official/full-no-filter/manifest.json",
+    "djay-pro/official/full-with-filter/manifest.json"
+  ]
+}

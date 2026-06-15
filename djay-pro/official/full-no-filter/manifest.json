@@ -1,0 +1,14 @@
+{
+  "name": "Full Map — No Filter",
+  "author": "discosammy",
+  "tier": "official",
+  "platform": "djay-pro",
+  "app": "control-flow",
+  "app_version_min": "1.0",
+  "map_file": "full-no-filter.djayMidiMapping",
+  "description": "All blocks mapped. Filter FX slot left unassigned so you can set your own.",
+  "mapped": ["fx-on-off", "fx-wet-dry", "fx-param", "stems-volume", "xy"],
+  "not_mapped": ["stems-fx-send"],
+  "known_gaps": "Stem FX send not available in djay Pro MIDI UI.",
+  "submitted": "2026-06-05"
+}
